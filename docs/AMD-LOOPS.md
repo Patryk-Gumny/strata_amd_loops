@@ -61,5 +61,5 @@ bash tools/packaging/build_loop_rdna_linux.sh
 ## Attribution
 
 AMD loop-adapter changes and documentation by **Patryk Gumny**. The base engine
-is the MIT-licensed Strata fork by Niko1221 and contributors; see `LICENSE` and
-`notices/`.
+is the MIT-licensed [Niko1221/Strata](https://github.com/Niko1221/Strata) fork and
+its contributors; see `LICENSE` and `notices/`.

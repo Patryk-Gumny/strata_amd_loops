@@ -1,6 +1,7 @@
 ﻿# Strata AMD Loops
 
 **Author:** Patryk Gumny  
+**Upstream:** [Niko1221/Strata](https://github.com/Niko1221/Strata)  
 **Engine:** Strata 0.1.70 with the AMD loop-adapter fork  
 **Targets:** AMD RDNA3 / RDNA3.5 - `gfx1100`, `gfx1151`  
 **Platforms:** Windows 11, Linux  
